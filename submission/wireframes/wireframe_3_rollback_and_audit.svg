@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, sans-serif">
+  <!-- Frame -->
+  <rect x="0" y="0" width="1120" height="620" rx="10" fill="#18181b" stroke="#2e2e34" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1120" height="36" rx="10" fill="#1f1f24"/>
+  <rect x="0" y="24" width="1120" height="12" fill="#1f1f24"/>
+  <line x1="0" y1="36" x2="1120" y2="36" stroke="#2e2e34"/>
+  <circle cx="20" cy="18" r="5.5" fill="#ef4444"/>
+  <circle cx="38" cy="18" r="5.5" fill="#f59e0b"/>
+  <circle cx="56" cy="18" r="5.5" fill="#22c55e"/>
+  <text x="560" y="22" fill="#a1a1aa" font-size="12" text-anchor="middle" font-weight="600">CodeZero AI IDE — Wireframe 3: Post-Execution Verification Audit &amp; One-Click Rollback</text>
+
+  <!-- Banner -->
+  <rect x="32" y="54" width="1056" height="74" rx="8" fill="#2a1905" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="56" y="82" fill="#fde68a" font-size="15.5" font-weight="700">☕ Coffee Mode Finished — Attention Needed (2 of 3 Verification Checks Passed)</text>
+  <text x="56" y="106" fill="#e4e4e7" font-size="11.5">Task #842 · Duration: 2m 14s · 14.2k tokens · Scope Compliance: 100% (2/2 planned files edited, 0 blocked attempts)</text>
+  <rect x="900" y="72" width="166" height="36" rx="6" fill="#7f1d1d" stroke="#ef4444"/>
+  <text x="983" y="94" fill="#fecaca" font-size="11.5" font-weight="700" text-anchor="middle">↩ One-Click Rollback</text>
+
+  <!-- Left Column: Verification Gate Results -->
+  <rect x="32" y="144" width="532" height="378" rx="8" fill="#141418" stroke="#2e2e36"/>
+  <text x="52" y="172" fill="#f4f4f5" font-size="13.5" font-weight="700">Declared Verification Commands</text>
+  <text x="52" y="190" fill="#71717a" font-size="10.5">Executed automatically at end of Coffee Mode run</text>
+
+  <!-- Check 1 -->
+  <rect x="50" y="206" width="496" height="62" rx="6" fill="#1e1e24" stroke="#065f46"/>
+  <text x="68" y="232" fill="#34d399" font-size="12.5" font-weight="700">✓  npm run build</text>
+  <text x="488" y="232" fill="#a1a1aa" font-size="11" text-anchor="end">4.2s · exit 0</text>
+  <text x="68" y="252" fill="#a1a1aa" font-size="10.5">tsc -b -v packages compiled cleanly (10 packages)</text>
+
+  <!-- Check 2 -->
+  <rect x="50" y="280" width="496" height="62" rx="6" fill="#1e1e24" stroke="#065f46"/>
+  <text x="68" y="306" fill="#34d399" font-size="12.5" font-weight="700">✓  npm run test:types</text>
+  <text x="488" y="306" fill="#a1a1aa" font-size="11" text-anchor="end">2.1s · exit 0</text>
+  <text x="68" y="326" fill="#a1a1aa" font-size="10.5">Adapter inference overloads validated against NestFactory &amp; TestingModule</text>
+
+  <!-- Check 3 (Failed) -->
+  <rect x="50" y="354" width="496" height="148" rx="6" fill="#231215" stroke="#ef4444"/>
+  <text x="68" y="380" fill="#fca5a5" font-size="12.5" font-weight="700">✕  npx vitest run packages/testing</text>
+  <text x="488" y="380" fill="#fca5a5" font-size="11" text-anchor="end">3.8s · exit 1</text>
+  <rect x="68" y="394" width="460" height="92" rx="5" fill="#120b0d" stroke="#450a0a"/>
+  <text x="80" y="416" fill="#f87171" font-size="10.5" font-family="Consolas, monospace">FAIL packages/testing/test/testing-module.spec.ts</text>
+  <text x="80" y="436" fill="#e4e4e7" font-size="10.5" font-family="Consolas, monospace">  Expected FastifyAdapter generic fallback to preserve</text>
+  <text x="80" y="454" fill="#e4e4e7" font-size="10.5" font-family="Consolas, monospace">  explicit INestApplication override when passed.</text>
+  <text x="80" y="474" fill="#93c5fd" font-size="10" font-family="Consolas, monospace">  → Jump to packages/testing/testing-module.ts:32</text>
+
+  <!-- Right Column: Actual vs Planned Blast Radius Audit -->
+  <rect x="580" y="144" width="508" height="378" rx="8" fill="#141418" stroke="#2e2e36"/>
+  <text x="600" y="172" fill="#f4f4f5" font-size="13.5" font-weight="700">Plan Gate &amp; Blast-Radius Audit</text>
+  <text x="600" y="190" fill="#71717a" font-size="10.5">Comparing approved scope against actual working tree diff</text>
+
+  <!-- Audit Table -->
+  <rect x="598" y="206" width="472" height="30" rx="4" fill="#1e1e24"/>
+  <text x="612" y="225" fill="#a1a1aa" font-size="10.5" font-weight="700">FILE PATH</text>
+  <text x="910" y="225" fill="#a1a1aa" font-size="10.5" font-weight="700">DIFF</text>
+  <text x="990" y="225" fill="#a1a1aa" font-size="10.5" font-weight="700">GATE</text>
+
+  <line x1="598" y1="274" x2="1070" y2="274" stroke="#27272a"/>
+  <text x="612" y="258" fill="#e4e4e7" font-size="11">packages/core/nest-factory.ts</text>
+  <text x="910" y="258" fill="#34d399" font-size="11">+14 / -4</text>
+  <text x="990" y="258" fill="#34d399" font-size="10.5" font-weight="700">✓ Planned</text>
+
+  <line x1="598" y1="312" x2="1070" y2="312" stroke="#27272a"/>
+  <text x="612" y="296" fill="#e4e4e7" font-size="11">packages/testing/testing-module.ts</text>
+  <text x="910" y="296" fill="#34d399" font-size="11">+22 / -6</text>
+  <text x="990" y="296" fill="#34d399" font-size="10.5" font-weight="700">✓ Planned</text>
+
+  <!-- Checkpoint Card -->
+  <rect x="598" y="332" width="472" height="106" rx="7" fill="#18221e" stroke="#10b981"/>
+  <text x="616" y="358" fill="#34d399" font-size="12" font-weight="700">Recovery Checkpoint Active</text>
+  <text x="616" y="378" fill="#e4e4e7" font-size="11" font-family="Consolas, monospace">refs/code0/checkpoints/task-842-20261217T2015Z</text>
+  <text x="616" y="398" fill="#a1a1aa" font-size="10.5">Captured base commit f91d8be + pre-run working tree state.</text>
+  <text x="616" y="418" fill="#a1a1aa" font-size="10.5">Rollback restores exact pre-run files without losing prior unstaged work.</text>
+
+  <!-- Cross Repo Check -->
+  <rect x="598" y="450" width="472" height="52" rx="6" fill="#1e1e24" stroke="#2e2e36"/>
+  <text x="616" y="472" fill="#93c5fd" font-size="11" font-weight="600">Cross-Repo Consumer Check: org/api-gateway</text>
+  <text x="616" y="490" fill="#a1a1aa" font-size="10">Public overload signature unchanged · 0 breaking contract changes detected.</text>
+
+  <!-- Bottom Action Bar -->
+  <rect x="32" y="538" width="1056" height="62" rx="8" fill="#1e1e24" stroke="#2e2e36"/>
+  <text x="54" y="574" fill="#a1a1aa" font-size="11.5">Working tree stays uncommitted until you review &amp; stage in Git Tree.</text>
+
+  <rect x="498" y="551" width="176" height="36" rx="6" fill="#27272a" stroke="#3f3f46"/>
+  <text x="586" y="573" fill="#e4e4e7" font-size="11.5" font-weight="600" text-anchor="middle">Inspect Diff in Git Tree</text>
+
+  <rect x="686" y="551" width="188" height="36" rx="6" fill="#2563eb"/>
+  <text x="780" y="573" fill="#ffffff" font-size="11.5" font-weight="700" text-anchor="middle">Fix Failure in New Plan</text>
+
+  <rect x="886" y="551" width="184" height="36" rx="6" fill="#7f1d1d" stroke="#ef4444"/>
+  <text x="978" y="573" fill="#fecaca" font-size="11.5" font-weight="700" text-anchor="middle">↩ Rollback Checkpoint</text>
+</svg>
